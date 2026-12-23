@@ -1,0 +1,133 @@
+{
+ "info": {
+  "pagina": 1,
+  "metodo": "TEXTO",
+  "itens": 0,
+  "modelo": "claude-sonnet-5-6",
+  "origem": "AO_VIVO",
+  "lido_em": "2026-12-21T19:43:15-03:00",
+  "segundos": 15.5,
+  "tokens_entrada": 15180,
+  "tokens_saida": 1090,
+  "custo_usd": 0.0441676,
+  "erro": ""
+ },
+ "saida": {
+  "fornecedor": "Oficina Modelo Móveis",
+  "tabela_numero": "27",
+  "substitui_numero": "26",
+  "vigencia_inicio": "04/01/2027",
+  "itens": [],
+  "regras": [
+   {
+    "tipo": "CONDICAO",
+    "texto": "Preços em reais (R$), por unidade, sem IPI. O IPI de 5% é destacado na nota fiscal.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "CONDICAO",
+    "texto": "Preços para entrega na cidade do Rio de Janeiro. Para outras cidades, o frete é cotado à parte.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "CONDICAO",
+    "texto": "Prazo de produção: 45 dias úteis após a confirmação do pedido e o pagamento do sinal.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "CONDICAO",
+    "texto": "Pagamento: 30% de sinal e o restante na entrega. Desconto de 3% para pagamento à vista.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "CONDICAO",
+    "texto": "Tecido do cliente (COM): usar o preço da Grade 1 e somar 8%. O cliente envia 10% a mais de tecido.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "Grade 1",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "CONDICAO",
+    "texto": "Medidas em centímetros (largura × profundidade × altura), com variação de até 2 cm.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "CONDICAO",
+    "texto": "Preços sujeitos a alteração sem aviso. Vale a tabela vigente na data do pedido.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "GRADE_TECIDO",
+    "texto": "Grade 1 Linho misto e algodão",
+    "sku": "",
+    "acabamento": "",
+    "grade": "Grade 1",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "GRADE_TECIDO",
+    "texto": "Grade 2 Bouclé e chenille",
+    "sku": "",
+    "acabamento": "",
+    "grade": "Grade 2",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "GRADE_TECIDO",
+    "texto": "Grade 3 Veludo",
+    "sku": "",
+    "acabamento": "",
+    "grade": "Grade 3",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "GRADE_TECIDO",
+    "texto": "Grade 4 Linho puro",
+    "sku": "",
+    "acabamento": "",
+    "grade": "Grade 4",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "GRADE_TECIDO",
+    "texto": "Couro Couro natural semianilina",
+    "sku": "",
+    "acabamento": "",
+    "grade": "Couro",
+    "valor": "",
+    "data": ""
+   }
+  ],
+  "duvidas": []
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "info": {
+  "pagina": 3,
+  "metodo": "TEXTO",
+  "itens": 30,
+  "modelo": "claude-sonnet-5-6",
+  "origem": "AO_VIVO",
+  "lido_em": "2026-12-21T19:43:25-03:00",
+  "segundos": 24.8,
+  "tokens_entrada": 14974,
+  "tokens_saida": 3414,
+  "custo_usd": 0.0722854,
+  "erro": ""
+ },
+ "saida": {
+  "fornecedor": "Oficina Modelo Móveis",
+  "tabela_numero": "27",
+  "substitui_numero": "",
+  "vigencia_inicio": "04/01/2027",
+  "itens": [
+   {
+    "sku": "IPE-03",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Módulo chaise",
+    "medidas": "90 × 160 × 75",
+    "acabamento": "",
+    "grade": "Grade 1",
+    "preco": "6.640,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "IPE-03",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Módulo chaise",
+    "medidas": "90 × 160 × 75",
+    "acabamento": "",
+    "grade": "Grade 2",
+    "preco": "7.090,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "IPE-03",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Módulo chaise",
+    "medidas": "90 × 160 × 75",
+    "acabamento": "",
+    "grade": "Grade 3",
+    "preco": "7.810,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "IPE-03",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Módulo chaise",
+    "medidas": "90 × 160 × 75",
+    "acabamento": "",
+    "grade": "Grade 4",
+    "preco": "8.340,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "IPE-03",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Módulo chaise",
+    "medidas": "90 × 160 × 75",
+    "acabamento": "",
+    "grade": "Couro",
+    "preco": "10.720,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "IPE-04",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Pufe do módulo",
+    "medidas": "90 × 90 × 42",
+    "acabamento": "",
+    "grade": "Grade 1",
+    "preco": "2.380,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "IPE-04",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Pufe do módulo",
+    "medidas": "90 × 90 × 42",
+    "acabamento": "",
+    "grade": "Grade 2",
+    "preco": "2.540,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "IPE-04",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Pufe do módulo",
+    "medidas": "90 × 90 × 42",
+    "acabamento": "",
+    "grade": "Grade 3",
+    "preco": "2.800,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "IPE-04",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Pufe do módulo",
+    "medidas": "90 × 90 × 42",
+    "acabamento": "",
+    "grade": "Grade 4",
+    "preco": "2.990,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "IPE-04",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Pufe do módulo",
+    "medidas": "90 × 90 × 42",
+    "acabamento": "",
+    "grade": "Couro",
+    "preco": "3.840,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "PER-01",
+    "produto": "Sofá Peroba",
+    "categoria": "Estofados",
+    "configuracao": "2 lugares",
+    "medidas": "170 × 90 × 82",
+    "acabamento": "",
+    "grade": "Grade 1",
+    "preco": "8.640,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "PER-01",
+    "produto": "Sofá Peroba",
+    "categoria": "Estofados",
+    "configuracao": "2 lugares",
+    "medidas": "170 × 90 × 82",
+    "acabamento": "",
+    "grade": "Grade 2",
+    "preco": "9.230,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "PER-01",
+    "produto": "Sofá Peroba",
+    "categoria": "Estofados",
+    "configuracao": "2 lugares",
+    "medidas": "170 × 90 × 82",
+    "acabamento": "",
+    "grade": "Grade 3",
+    "preco": "10.170,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "PER-01",
+    "produto": "Sofá Peroba",
+    "categoria": "Estofados",
+    "configuracao": "2 lugares",
+    "medidas": "170 × 90 × 82",
+    "acabamento": "",
+    "grade": "Grade 4",
+    "preco": "10.860,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "PER-01",
+    "produto": "Sofá Peroba",
+    "categoria": "Estofados",
+    "configuracao": "2 lugares",
+    "medidas": "170 × 90 × 82",
+    "acabamento": "",
+    "grade": "Couro",
+    "preco": "13.960,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "PER-02",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "3 lugares",
+    "medidas": "210 × 90 × 82",
+    "acabamento": "",
+    "grade": "Grade 1",
+    "preco": "10.980,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "PER-02",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "3 lugares",
+    "medidas": "210 × 90 × 82",
+    "acabamento": "",
+    "grade": "Grade 2",
+    "preco": "11.730,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "PER-02",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "3 lugares",
+    "medidas": "210 × 90 × 82",
+    "acabamento": "",
+    "grade": "Grade 3",
+    "preco": "12.920,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "PER-02",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "3 lugares",
+    "medidas": "210 × 90 × 82",
+    "acabamento": "",
+    "grade": "Grade 4",
+    "preco": "13.800,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "PER-02",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "3 lugares",
+    "medidas": "210 × 90 × 82",
+    "acabamento": "",
+    "grade": "Couro",
+    "preco": "17.730,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SEI-01",
+    "produto": "Pufe Seixo",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 50",
+    "medidas": "50 × 50 × 42",
+    "acabamento": "",
+    "grade": "Grade 1",
+    "preco": "1.240,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SEI-01",
+    "produto": "Pufe Seixo",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 50",
+    "medidas": "50 × 50 × 42",
+    "acabamento": "",
+    "grade": "Grade 2",
+    "preco": "1.320,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SEI-01",
+    "produto": "Pufe Seixo",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 50",
+    "medidas": "50 × 50 × 42",
+    "acabamento": "",
+    "grade": "Grade 3",
+    "preco": "1.460,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SEI-01",
+    "produto": "Pufe Seixo",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 50",
+    "medidas": "50 × 50 × 42",
+    "acabamento": "",
+    "grade": "Grade 4",
+    "preco": "1.560,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SEI-01",
+    "produto": "Pufe Seixo",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 50",
+    "medidas": "50 × 50 × 42",
+    "acabamento": "",
+    "grade": "Couro",
+    "preco": "2.010,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SEI-02",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 70",
+    "medidas": "70 × 70 × 42",
+    "acabamento": "",
+    "grade": "Grade 1",
+    "preco": "1.690,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SEI-02",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 70",
+    "medidas": "70 × 70 × 42",
+    "acabamento": "",
+    "grade": "Grade 2",
+    "preco": "1.800,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SEI-02",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 70",
+    "medidas": "70 × 70 × 42",
+    "acabamento": "",
+    "grade": "Grade 3",
+    "preco": "1.990,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SEI-02",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 70",
+    "medidas": "70 × 70 × 42",
+    "acabamento": "",
+    "grade": "Grade 4",
+    "preco": "2.120,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SEI-02",
+    "produto": "",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 70",
+    "medidas": "70 × 70 × 42",
+    "acabamento": "",
+    "grade": "Couro",
+    "preco": "2.730,00",
+    "preco_riscado": ""
+   }
+  ],
+  "regras": [
+   {
+    "tipo": "CONDICAO",
+    "texto": "Preços em R$ por unidade, sem IPI.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "CONDICAO",
+    "texto": "Almofadas decorativas não inclusas.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "CONDICAO",
+    "texto": "Pedidos com tecido do cliente (COM): ver as condições na página 1.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   }
+  ],
+  "duvidas": []
+ }
+}

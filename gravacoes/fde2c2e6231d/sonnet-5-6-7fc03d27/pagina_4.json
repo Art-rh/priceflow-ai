@@ -1,0 +1,313 @@
+{
+ "info": {
+  "pagina": 4,
+  "metodo": "TEXTO",
+  "itens": 22,
+  "modelo": "claude-sonnet-5-6",
+  "origem": "AO_VIVO",
+  "lido_em": "2026-12-21T19:43:25-03:00",
+  "segundos": 24.8,
+  "tokens_entrada": 15940,
+  "tokens_saida": 3391,
+  "custo_usd": 0.0687317,
+  "erro": ""
+ },
+ "saida": {
+  "fornecedor": "Oficina Modelo Móveis",
+  "tabela_numero": "27",
+  "substitui_numero": "",
+  "vigencia_inicio": "04/01/2027",
+  "itens": [
+   {
+    "sku": "BAS-180",
+    "produto": "Mesa de jantar Basalto",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "180 × 90 × 76",
+    "acabamento": "Freijó",
+    "grade": "",
+    "preco": "6.850,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "BAS-180",
+    "produto": "Mesa de jantar Basalto",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "180 × 90 × 76",
+    "acabamento": "Nogueira",
+    "grade": "",
+    "preco": "7.320,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "BAS-180",
+    "produto": "Mesa de jantar Basalto",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "180 × 90 × 76",
+    "acabamento": "Laca off-white",
+    "grade": "",
+    "preco": "6.240,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "BAS-220",
+    "produto": "Mesa de jantar Basalto",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "220 × 100 × 76",
+    "acabamento": "Freijó",
+    "grade": "",
+    "preco": "8.190,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "BAS-220",
+    "produto": "Mesa de jantar Basalto",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "220 × 100 × 76",
+    "acabamento": "Nogueira",
+    "grade": "",
+    "preco": "8.760,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "BAS-220",
+    "produto": "Mesa de jantar Basalto",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "220 × 100 × 76",
+    "acabamento": "Laca off-white",
+    "grade": "",
+    "preco": "7.450,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SAL-01",
+    "produto": "Cadeira Sálvia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "48 × 55 × 82",
+    "acabamento": "Freijó",
+    "grade": "Grade 1",
+    "preco": "1.890,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SAL-01",
+    "produto": "Cadeira Sálvia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "48 × 55 × 82",
+    "acabamento": "Freijó",
+    "grade": "Grade 2",
+    "preco": "2.040,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SAL-01",
+    "produto": "Cadeira Sálvia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "48 × 55 × 82",
+    "acabamento": "Freijó",
+    "grade": "Couro",
+    "preco": "2.380,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SAL-01",
+    "produto": "Cadeira Sálvia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "48 × 55 × 82",
+    "acabamento": "Nogueira",
+    "grade": "Grade 1",
+    "preco": "1.990,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SAL-01",
+    "produto": "Cadeira Sálvia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "48 × 55 × 82",
+    "acabamento": "Nogueira",
+    "grade": "Grade 2",
+    "preco": "2.140,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "SAL-01",
+    "produto": "Cadeira Sálvia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "48 × 55 × 82",
+    "acabamento": "Nogueira",
+    "grade": "Couro",
+    "preco": "2.480,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "QUA-45",
+    "produto": "Mesa lateral Quartzo",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "Ø 45 × 55",
+    "acabamento": "Mármore branco",
+    "grade": "",
+    "preco": "2.480,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "QUA-45",
+    "produto": "Mesa lateral Quartzo",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "Ø 45 × 55",
+    "acabamento": "Mármore Marquina",
+    "grade": "",
+    "preco": "2.690,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "QUA-45",
+    "produto": "Mesa lateral Quartzo",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "Ø 45 × 55",
+    "acabamento": "Travertino",
+    "grade": "",
+    "preco": "2.350",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "ALE-65",
+    "produto": "Banqueta Alecrim",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "Assento a 65 cm (balcão)",
+    "medidas": "",
+    "acabamento": "Freijó",
+    "grade": "",
+    "preco": "1.390,00",
+    "preco_riscado": "1.650,00"
+   },
+   {
+    "sku": "ALE-65",
+    "produto": "Banqueta Alecrim",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "Assento a 65 cm (balcão)",
+    "medidas": "",
+    "acabamento": "Preto fosco",
+    "grade": "",
+    "preco": "1.480,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "ALE-75",
+    "produto": "Banqueta Alecrim",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "Assento a 75 cm (bar)",
+    "medidas": "",
+    "acabamento": "Freijó",
+    "grade": "",
+    "preco": "1.720,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "ALE-75",
+    "produto": "Banqueta Alecrim",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "Assento a 75 cm (bar)",
+    "medidas": "",
+    "acabamento": "Preto fosco",
+    "grade": "",
+    "preco": "1.560,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "ARD-160",
+    "produto": "Aparador Ardósia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "160 × 45 × 80",
+    "acabamento": "Freijó",
+    "grade": "",
+    "preco": "5.980,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "ARD-160",
+    "produto": "Aparador Ardósia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "160 × 45 × 80",
+    "acabamento": "Nogueira",
+    "grade": "",
+    "preco": "6.420,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "ARD-160",
+    "produto": "Aparador Ardósia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "",
+    "medidas": "160 × 45 × 80",
+    "acabamento": "Laca colorida",
+    "grade": "",
+    "preco": "sob consulta",
+    "preco_riscado": ""
+   }
+  ],
+  "regras": [
+   {
+    "tipo": "CONDICAO",
+    "texto": "Preços em R$ por unidade, sem IPI. Medidas em cm.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   },
+   {
+    "tipo": "PROMOCAO",
+    "texto": "* Promoção válida para pedidos até 31/01/2027.",
+    "sku": "ALE-65",
+    "acabamento": "Freijó",
+    "grade": "",
+    "valor": "",
+    "data": "31/01/2027"
+   },
+   {
+    "tipo": "CORRECAO",
+    "texto": "Poltrona Cambará (CAM-01), couro: R$ 7.940,00. O valor impresso na página 2 está errado.",
+    "sku": "CAM-01",
+    "acabamento": "",
+    "grade": "Couro",
+    "valor": "7.940,00",
+    "data": ""
+   },
+   {
+    "tipo": "FIM_DE_LINHA",
+    "texto": "Mesa lateral Quartzo em Travertino (QUA-45) sai de linha em 31/03/2027. Pedidos aceitos até essa data.",
+    "sku": "QUA-45",
+    "acabamento": "Travertino",
+    "grade": "",
+    "valor": "",
+    "data": "31/03/2027"
+   },
+   {
+    "tipo": "PROMOCAO",
+    "texto": "Banqueta Alecrim 65 cm em Freijó (ALE-65): depois de 31/01/2027, volta a valer R$ 1.650,00.",
+    "sku": "ALE-65",
+    "acabamento": "Freijó",
+    "grade": "",
+    "valor": "1.650,00",
+    "data": "31/01/2027"
+   }
+  ],
+  "duvidas": []
+ }
+}

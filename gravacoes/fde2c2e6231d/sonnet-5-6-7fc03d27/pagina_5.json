@@ -1,0 +1,112 @@
+{
+ "info": {
+  "pagina": 5,
+  "metodo": "OCR",
+  "itens": 7,
+  "modelo": "claude-sonnet-5-6",
+  "origem": "AO_VIVO",
+  "lido_em": "2026-12-21T19:43:15-03:00",
+  "segundos": 14.6,
+  "tokens_entrada": 13052,
+  "tokens_saida": 1078,
+  "custo_usd": 0.039685200000000004,
+  "erro": ""
+ },
+ "saida": {
+  "fornecedor": "Oficina Modelo Móveis",
+  "tabela_numero": "27",
+  "substitui_numero": "",
+  "vigencia_inicio": "04/01/2027",
+  "itens": [
+   {
+    "sku": "JUC-01",
+    "produto": "Poltrona Juçara",
+    "categoria": "Lançamentos 2027",
+    "configuracao": "",
+    "medidas": "80 × 85 × 90",
+    "acabamento": "",
+    "grade": "Grade 1",
+    "preco": "5.290,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "JUC-01",
+    "produto": "Poltrona Juçara",
+    "categoria": "Lançamentos 2027",
+    "configuracao": "",
+    "medidas": "80 × 85 × 90",
+    "acabamento": "",
+    "grade": "Grade 2",
+    "preco": "5.640,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "JUC-01",
+    "produto": "Poltrona Juçara",
+    "categoria": "Lançamentos 2027",
+    "configuracao": "",
+    "medidas": "80 × 85 × 90",
+    "acabamento": "",
+    "grade": "Grade 3",
+    "preco": "6.180,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "JUC-01",
+    "produto": "Poltrona Juçara",
+    "categoria": "Lançamentos 2027",
+    "configuracao": "",
+    "medidas": "80 × 85 × 90",
+    "acabamento": "",
+    "grade": "Grade 4",
+    "preco": "—",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "JUC-01",
+    "produto": "Poltrona Juçara",
+    "categoria": "Lançamentos 2027",
+    "configuracao": "",
+    "medidas": "80 × 85 × 90",
+    "acabamento": "",
+    "grade": "Couro",
+    "preco": "7.350,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "CAL-01",
+    "produto": "Mesa de centro Calcário",
+    "categoria": "Lançamentos 2027",
+    "configuracao": "",
+    "medidas": "100 × 60 × 35",
+    "acabamento": "Freijó",
+    "grade": "",
+    "preco": "3.780,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "CAL-01",
+    "produto": "Mesa de centro Calcário",
+    "categoria": "Lançamentos 2027",
+    "configuracao": "",
+    "medidas": "100 × 60 × 35",
+    "acabamento": "Travertino",
+    "grade": "",
+    "preco": "4.250,00",
+    "preco_riscado": ""
+   }
+  ],
+  "regras": [
+   {
+    "tipo": "CONDICAO",
+    "texto": "Itens incluídos depois do fechamento da tabela. Preços em R$ por unidade, sem IPI.",
+    "sku": "",
+    "acabamento": "",
+    "grade": "",
+    "valor": "",
+    "data": ""
+   }
+  ],
+  "duvidas": []
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "info": {
+  "pagina": 1,
+  "metodo": "TEXTO",
+  "itens": 6,
+  "modelo": "claude-haiku-5-5",
+  "origem": "AO_VIVO",
+  "lido_em": "2026-12-22T10:25:48-03:00",
+  "segundos": 7.8,
+  "tokens_entrada": 14116,
+  "tokens_saida": 838,
+  "custo_usd": 0.0021644999999999998,
+  "erro": ""
+ },
+ "saida": {
+  "fornecedor": "Ateliê Sem Código",
+  "tabela_numero": "5",
+  "substitui_numero": "",
+  "vigencia_inicio": "01/02/2027",
+  "itens": [
+   {
+    "sku": "",
+    "produto": "Sofá Paineira",
+    "categoria": "",
+    "configuracao": "",
+    "medidas": "",
+    "acabamento": "",
+    "grade": "",
+    "preco": "1.370,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "",
+    "produto": "Poltrona Sucupira",
+    "categoria": "",
+    "configuracao": "",
+    "medidas": "",
+    "acabamento": "",
+    "grade": "",
+    "preco": "4.600,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "",
+    "produto": "Sofá Angico",
+    "categoria": "",
+    "configuracao": "",
+    "medidas": "",
+    "acabamento": "",
+    "grade": "",
+    "preco": "1.460,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "",
+    "produto": "Puff Pitanga",
+    "categoria": "",
+    "configuracao": "",
+    "medidas": "",
+    "acabamento": "",
+    "grade": "",
+    "preco": "3.590,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "",
+    "produto": "Poltrona Imbuia",
+    "categoria": "",
+    "configuracao": "",
+    "medidas": "",
+    "acabamento": "",
+    "grade": "",
+    "preco": "3.850,00",
+    "preco_riscado": ""
+   },
+   {
+    "sku": "",
+    "produto": "Sofá Aroeira",
+    "categoria": "",
+    "configuracao": "",
+    "medidas": "",
+    "acabamento": "",
+    "grade": "",
+    "preco": "4.440,00",
+    "preco_riscado": ""
+   }
+  ],
+  "regras": [],
+  "duvidas": []
+ }
+}
